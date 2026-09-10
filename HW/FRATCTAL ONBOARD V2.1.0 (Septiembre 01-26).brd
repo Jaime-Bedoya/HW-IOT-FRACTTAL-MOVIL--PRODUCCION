@@ -24,20 +24,20 @@
 <layer number="13" name="Route13" color="4" fill="5" visible="no" active="no"/>
 <layer number="14" name="GND2" color="5" fill="1" visible="no" active="yes"/>
 <layer number="15" name="SIGNAL" color="63" fill="1" visible="no" active="yes"/>
-<layer number="16" name="Bottom" color="62" fill="1" visible="no" active="yes"/>
-<layer number="17" name="Pads" color="2" fill="1" visible="no" active="yes"/>
-<layer number="18" name="Vias" color="2" fill="1" visible="no" active="yes"/>
+<layer number="16" name="Bottom" color="62" fill="1" visible="yes" active="yes"/>
+<layer number="17" name="Pads" color="2" fill="1" visible="yes" active="yes"/>
+<layer number="18" name="Vias" color="2" fill="1" visible="yes" active="yes"/>
 <layer number="19" name="Unrouted" color="6" fill="1" visible="yes" active="yes"/>
 <layer number="20" name="Dimension" color="24" fill="1" visible="yes" active="yes"/>
-<layer number="21" name="tPlace" color="49" fill="1" visible="yes" active="yes"/>
-<layer number="22" name="bPlace" color="49" fill="1" visible="no" active="yes"/>
+<layer number="21" name="tPlace" color="49" fill="1" visible="no" active="yes"/>
+<layer number="22" name="bPlace" color="49" fill="1" visible="yes" active="yes"/>
 <layer number="23" name="tOrigins" color="15" fill="1" visible="no" active="yes"/>
-<layer number="24" name="bOrigins" color="15" fill="1" visible="no" active="yes"/>
-<layer number="25" name="tNames" color="49" fill="1" visible="yes" active="yes"/>
+<layer number="24" name="bOrigins" color="15" fill="1" visible="yes" active="yes"/>
+<layer number="25" name="tNames" color="49" fill="1" visible="no" active="yes"/>
 <layer number="26" name="bNames" color="49" fill="1" visible="no" active="yes"/>
 <layer number="27" name="tValues" color="49" fill="1" visible="no" active="yes"/>
 <layer number="28" name="bValues" color="49" fill="1" visible="no" active="yes"/>
-<layer number="29" name="tStop" color="50" fill="1" visible="yes" active="yes"/>
+<layer number="29" name="tStop" color="50" fill="1" visible="no" active="yes"/>
 <layer number="30" name="bStop" color="50" fill="1" visible="no" active="yes"/>
 <layer number="31" name="tCream" color="50" fill="1" visible="no" active="yes"/>
 <layer number="32" name="bCream" color="50" fill="1" visible="no" active="yes"/>
@@ -197,7 +197,7 @@
 <layer number="251" name="SMDround" color="12" fill="11" visible="no" active="no"/>
 <layer number="252" name="dimension2" color="7" fill="1" visible="no" active="yes"/>
 <layer number="253" name="Extra" color="7" fill="1" visible="no" active="no"/>
-<layer number="254" name="cooling" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="254" name="cooling" color="7" fill="1" visible="no" active="yes"/>
 <layer number="255" name="routoute" color="7" fill="1" visible="no" active="yes"/>
 </layers>
 <board>
@@ -26638,8 +26638,9 @@ Feel free to contact us at &lt;a href="mailto:Support@PCBLayout.com"&gt;Support@
 <attributes>
 </attributes>
 <variantdefs>
-<variantdef name="Produccion" current="yes"/>
+<variantdef name="Produccion"/>
 <variantdef name="PIck_Place_Prototipos"/>
+<variantdef name="Produccion_Sin_Modbus" current="yes"/>
 </variantdefs>
 <classes>
 <class number="0" name="default" width="0" drill="0">
@@ -26921,7 +26922,7 @@ design rules under a new name.</description>
 <element name="C11" library="1-CAPACITOR-cap-master" library_urn="urn:adsk.eagle:library:37149553" package="6032-28R/T" package3d_urn="urn:adsk.eagle:package:37149855/1" override_package3d_urn="urn:adsk.eagle:package:50681117/2" override_package_urn="urn:adsk.eagle:footprint:37149685/1" value="100uF" x="4.809" y="-6.257" smashed="yes" rot="MR180">
 <attribute name="DIGI" value="478-11217-1-ND" x="4.809" y="-6.257" size="1.778" layer="28" rot="MR180" display="off"/>
 <attribute name="NAME" x="4.1515" y="-5.812" size="0.6096" layer="26" ratio="15" rot="MR180"/>
-<attribute name="VALUE" x="4.6505" y="-4.7515" size="0.6096" layer="28" ratio="15" rot="MR270"/>
+<attribute name="VALUE" x="4.2515" y="-5.7495" size="0.6096" layer="28" ratio="15" rot="MR180"/>
 </element>
 <element name="R9" library="3-rcl" package="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="330" x="-1.0615" y="4.05" smashed="yes" rot="MR180">
 <attribute name="DIGI" value="RMCF0603FT330RCT-ND" x="-1.0615" y="4.05" size="1.778" layer="28" rot="MR180" display="off"/>
@@ -26931,9 +26932,9 @@ design rules under a new name.</description>
 </element>
 <element name="LED2" library="4-led" package="CHIPLED_0603" package3d_urn="urn:adsk.eagle:package:38419055/2" value="GREEN" x="-2.3685" y="1.627" smashed="yes" rot="MR180">
 <attribute name="DIGI" value="3147-B1911PG--20D000514U1930CT-ND" x="-2.3685" y="1.627" size="1.778" layer="28" rot="MR180" display="off"/>
+<attribute name="NAME" x="-2.3685" y="1.627" size="1.27" layer="36" rot="MR270" align="center"/>
 <attribute name="NAME" x="0.1715" y="1.627" size="1.27" layer="35" rot="MR270" align="center"/>
 <attribute name="NAME" x="-2.3685" y="1.627" size="0.6096" layer="26" ratio="15" rot="MR270" align="center"/>
-<attribute name="NAME" x="-2.3685" y="1.627" size="1.27" layer="36" rot="MR270" align="center"/>
 <attribute name="POPULARITY" value="28" x="-2.3685" y="1.627" size="1.778" layer="28" rot="MR180" display="off"/>
 <attribute name="VALUE" x="-2.3685" y="1.627" size="0.5" layer="28" ratio="15" rot="MR270" align="center"/>
 </element>
@@ -27004,7 +27005,7 @@ design rules under a new name.</description>
 <attribute name="NAME" x="-53.848" y="13.843" size="0.8128" layer="35" font="vector" ratio="16" rot="SR90" align="center"/>
 <attribute name="VALUE" x="-54.098" y="13.893" size="0.22" layer="27" font="vector" ratio="15" rot="SR90" align="center"/>
 </element>
-<element name="J2" library="5-terminal block SMD" library_urn="urn:adsk.eagle:library:40731588" package="CONN_2059-303/998-403_WAG" package3d_urn="urn:adsk.eagle:package:40731593/4" value="2059-303" x="22.2885" y="19.5975" smashed="yes" rot="R90">
+<element name="J2" library="5-terminal block SMD" library_urn="urn:adsk.eagle:library:40731588" package="CONN_2059-303/998-403_WAG" package3d_urn="urn:adsk.eagle:package:40731593/4" value="2059-303" x="22.2885" y="19.5975" populate="no" smashed="yes" rot="R90">
 <attribute name="COPYRIGHT" value="Copyright (C) 2023 Ultra Librarian. All rights reserved." x="22.2885" y="19.5975" size="1.778" layer="27" rot="R90" display="off"/>
 <attribute name="DIGI" value="2946-2059-303/998-403CT-ND" x="22.2885" y="19.5975" size="1.778" layer="27" rot="R90" display="off"/>
 <attribute name="MANUFACTURER_PART_NUMBER" value="2059-303/998-403" x="22.2885" y="19.5975" size="1.778" layer="27" rot="R90" display="off"/>
@@ -27345,9 +27346,9 @@ design rules under a new name.</description>
 </element>
 <element name="LED3" library="4-led" library_urn="urn:adsk.eagle:library:38419015" package="CHIPLED_0603" package3d_urn="urn:adsk.eagle:package:38419055/3" value="GREEN" x="-53.8355" y="-9.846" smashed="yes" rot="MR90">
 <attribute name="DIGI" value="3147-B1911PG--20D000514U1930CT-ND" x="-46.1355" y="-14.746" size="1.778" layer="28" rot="MR90" display="off"/>
+<attribute name="NAME" x="-53.8355" y="-9.846" size="1.27" layer="36" rot="MR180" align="center"/>
 <attribute name="NAME" x="-53.8355" y="-7.306" size="1.27" layer="35" rot="MR180" align="center"/>
 <attribute name="NAME" x="-53.8355" y="-9.846" size="0.6096" layer="26" ratio="15" rot="MR180" align="center"/>
-<attribute name="NAME" x="-53.8355" y="-9.846" size="1.27" layer="36" rot="MR180" align="center"/>
 <attribute name="POPULARITY" value="28" x="-46.1355" y="-14.746" size="1.778" layer="28" rot="MR90" display="off"/>
 <attribute name="VALUE" x="-53.8355" y="-9.846" size="0.5" layer="28" ratio="15" rot="MR180" align="center"/>
 </element>
@@ -27505,7 +27506,7 @@ design rules under a new name.</description>
 <attribute name="NAME" x="30.485" y="-7.836" size="1.27" layer="36" rot="MR0" align="center"/>
 <attribute name="VALUE" x="30.485" y="-7.836" size="0.4064" layer="28" ratio="15" rot="MR0" align="center"/>
 </element>
-<element name="L2" library="5-INDUCTOR" library_urn="urn:adsk.eagle:library:44967560" package="IND_PCC-M0530M_PAN-M" package3d_urn="urn:adsk.eagle:package:45382394/3" value="4.7uH" x="3.4655" y="-13.71" smashed="yes" rot="R270">
+<element name="L2" library="5-INDUCTOR" library_urn="urn:adsk.eagle:library:44967560" package="IND_PCC-M0530M_PAN-M" package3d_urn="urn:adsk.eagle:package:45382394/3" value="4.7uH" x="3.4655" y="-13.71" populate="no" smashed="yes" rot="R270">
 <attribute name="COPYRIGHT" value="Copyright (C) 2024 Ultra Librarian. All rights reserved." x="3.4655" y="-13.71" size="1.778" layer="27" rot="R270" display="off"/>
 <attribute name="DIGI" value="P19757CT-ND" x="3.4655" y="-13.71" size="1.778" layer="27" rot="R270" display="off"/>
 <attribute name="MANUFACTURER_PART_NUMBER" value="ETQ-P3M3R3YFP" x="3.4655" y="-13.71" size="1.778" layer="27" rot="R270" display="off"/>
@@ -27525,26 +27526,26 @@ design rules under a new name.</description>
 <attribute name="SNAPEDA_LINK" value="https://www.snapeda.com/parts/155124M173200/Wurth+Electronics/view-part/?ref=snap" x="-55.1815" y="3.991" size="1.778" layer="28" rot="MR90" display="off"/>
 <attribute name="VALUE" x="-55.0815" y="3.991" size="0.5" layer="28" ratio="15" rot="MR90" align="bottom-center"/>
 </element>
-<element name="C43" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" package="0402-MIN" package3d_urn="urn:adsk.eagle:package:45431781/4" value="100pF" x="-38.10714375" y="20.70726875" smashed="yes" rot="MR220">
+<element name="C43" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" package="0402-MIN" package3d_urn="urn:adsk.eagle:package:45431781/4" value="100pF" x="-38.10714375" y="20.70726875" populate="no" smashed="yes" rot="MR220">
 <attribute name="DIGI" value="399-17545-1-ND" x="-38.10714375" y="20.70726875" size="1.778" layer="28" rot="MR220" display="off"/>
 <attribute name="DIGIKEY_2" value="NO ENSAMBLAR" x="-38.10714375" y="20.70726875" size="1.778" layer="28" rot="MR220" display="off"/>
 <attribute name="NAME" x="-38.10714375" y="20.70726875" size="1.27" layer="36" rot="MR220" align="center"/>
 <attribute name="NAME" x="-38.10714375" y="20.70726875" size="0.6096" layer="26" ratio="15" rot="MR220" align="center"/>
 <attribute name="VALUE" x="-38.10714375" y="20.70726875" size="0.3" layer="28" ratio="15" rot="MR220" align="center"/>
 </element>
-<element name="R8" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" package="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="10" x="-44.5065" y="19.378" smashed="yes" rot="MR0">
+<element name="R8" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" package="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="10" x="-44.5065" y="19.378" populate="no" smashed="yes" rot="MR0">
 <attribute name="DIGI" value="RMCF0603FT10R0CT-ND" x="-44.5065" y="19.378" size="1.778" layer="28" rot="MR0" display="off"/>
 <attribute name="NAME" x="-44.5065" y="19.378" size="0.6096" layer="26" ratio="15" rot="MR0" align="center"/>
 <attribute name="NAME" x="-44.5065" y="19.378" size="1.27" layer="36" rot="MR0" align="center"/>
 <attribute name="VALUE" x="-44.5065" y="19.378" size="0.5" layer="28" ratio="15" rot="MR0" align="center"/>
 </element>
-<element name="C51" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" package="C0603" package3d_urn="urn:adsk.eagle:package:37148732/7" value="0.1uF" x="-45.3265" y="22.4835" smashed="yes" rot="MR90">
+<element name="C51" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" package="C0603" package3d_urn="urn:adsk.eagle:package:37148732/7" value="0.1uF" x="-45.3265" y="22.4835" populate="no" smashed="yes" rot="MR90">
 <attribute name="DIGI" value="399-C0603C104K1RACAUTOCT-ND" x="-45.3265" y="22.4835" size="1.778" layer="28" rot="MR90" display="off"/>
 <attribute name="NAME" x="-45.3265" y="22.4835" size="0.6096" layer="26" ratio="15" rot="MR90" align="center"/>
 <attribute name="NAME" x="-45.3265" y="22.4835" size="1.27" layer="36" rot="MR90" align="center"/>
 <attribute name="VALUE" x="-45.3265" y="22.4835" size="0.5" layer="28" ratio="15" rot="MR90" align="center"/>
 </element>
-<element name="U12" library="5-VOLTAGE-REFERENCE" library_urn="urn:adsk.eagle:library:45060830" package="SOT95P237X112-3N" package3d_urn="urn:adsk.eagle:package:45060833/2" value="REF3030" x="-49.6645" y="21.808" smashed="yes" rot="MR270">
+<element name="U12" library="5-VOLTAGE-REFERENCE" library_urn="urn:adsk.eagle:library:45060830" package="SOT95P237X112-3N" package3d_urn="urn:adsk.eagle:package:45060833/2" value="REF3030" x="-49.6645" y="21.808" populate="no" smashed="yes" rot="MR270">
 <attribute name="CHECK_PRICES" value="https://www.snapeda.com/parts/REF3030AIDBZR/Texas+Instruments/view-part/?ref=eda" x="-49.6645" y="21.808" size="1.778" layer="28" rot="MR270" display="off"/>
 <attribute name="DESCRIPTION" value=" 3-V, 50-ppm/°C, 50-µA in 3-pin SOT-23 package series (bandgap) voltage reference " x="-49.6645" y="21.808" size="1.778" layer="28" rot="MR270" display="off"/>
 <attribute name="DIGI" value="296-26323-1-ND" x="-49.6645" y="21.808" size="1.778" layer="28" rot="MR270" display="off"/>
@@ -27557,13 +27558,13 @@ design rules under a new name.</description>
 <attribute name="SNAPEDA_LINK" value="https://www.snapeda.com/parts/REF3030AIDBZR/Texas+Instruments/view-part/?ref=snap" x="-49.6645" y="21.808" size="1.778" layer="28" rot="MR270" display="off"/>
 <attribute name="VALUE" x="-48.477809375" y="21.706909375" size="0.3" layer="28" ratio="15" rot="SMR0"/>
 </element>
-<element name="C52" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" package="C0603" package3d_urn="urn:adsk.eagle:package:37148732/7" value="0.1uF" x="-47.161" y="22.508" smashed="yes" rot="MR90">
+<element name="C52" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" package="C0603" package3d_urn="urn:adsk.eagle:package:37148732/7" value="0.1uF" x="-47.161" y="22.508" populate="no" smashed="yes" rot="MR90">
 <attribute name="DIGI" value="399-C0603C104K1RACAUTOCT-ND" x="-47.161" y="17.047" size="1.778" layer="28" rot="MR90" display="off"/>
 <attribute name="NAME" x="-47.161" y="22.508" size="0.6096" layer="26" ratio="15" rot="MR90" align="center"/>
 <attribute name="NAME" x="-47.161" y="22.508" size="1.27" layer="36" rot="MR90" align="center"/>
 <attribute name="VALUE" x="-47.161" y="22.508" size="0.5" layer="28" ratio="15" rot="MR90" align="center"/>
 </element>
-<element name="C53" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" package="C0603" package3d_urn="urn:adsk.eagle:package:37148732/7" value="1uF" x="-50.608" y="18.9685" smashed="yes" rot="MR180">
+<element name="C53" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" package="C0603" package3d_urn="urn:adsk.eagle:package:37148732/7" value="1uF" x="-50.608" y="18.9685" populate="no" smashed="yes" rot="MR180">
 <attribute name="DIGI" value="587-2400-1-ND" x="-49.973" y="21.2545" size="1.778" layer="28" rot="MR180" display="off"/>
 <attribute name="NAME" x="-50.608" y="18.9685" size="0.6096" layer="26" ratio="15" rot="MR180" align="center"/>
 <attribute name="NAME" x="-50.608" y="18.9685" size="1.27" layer="36" rot="MR180" align="center"/>
@@ -27652,7 +27653,7 @@ design rules under a new name.</description>
 <attribute name="NAME" x="15.908" y="3.1985" size="1.27" layer="36" rot="MR90" align="center"/>
 <attribute name="VALUE" x="15.908" y="3.1985" size="0.5" layer="28" ratio="15" rot="MR90" align="center"/>
 </element>
-<element name="XT1" library="4-XTAL" package="830055293" override_package3d_urn="urn:adsk.eagle:package:46781407/2" override_package_urn="urn:adsk.eagle:footprint:46781408/1" override_locally_modified="yes" value="14.7456MHZ" x="5.35" y="14" smashed="yes" rot="R90">
+<element name="XT1" library="4-XTAL" package="830055293" override_package3d_urn="urn:adsk.eagle:package:46781407/2" override_package_urn="urn:adsk.eagle:footprint:46781408/1" override_locally_modified="yes" value="14.7456MHZ" x="5.35" y="14" populate="no" smashed="yes" rot="R90">
 <attribute name="DIGI" value="732-830055293CT-ND" x="5.35" y="14" size="1.778" layer="27" rot="R90" display="off"/>
 <attribute name="NAME" x="6.243" y="14.198" size="0.6096" layer="25" font="vector" ratio="15" rot="R180"/>
 <attribute name="VALUE" x="6.443" y="14.118" size="0.254" layer="27" font="vector" ratio="15" rot="R180"/>
@@ -27662,8 +27663,8 @@ design rules under a new name.</description>
 <attribute name="DIGI" value="893-1128-1-ND" x="6.49" y="2.3" size="1.778" layer="27" rot="R180" display="off"/>
 <attribute name="MANUFACTURER_NAME" value="Torex Semiconductor" x="6.49" y="2.3" size="1.778" layer="27" rot="R180" display="off"/>
 <attribute name="MANUFACTURER_PART_NUMBER" value="XC6220B331PR-G" x="6.49" y="2.3" size="1.778" layer="27" rot="R180" display="off"/>
-<attribute name="NAME" x="6.49" y="2.3" size="0.6096" layer="25" ratio="15" rot="SR180" align="center"/>
-<attribute name="VALUE" x="6.46" y="2.35" size="0.254" layer="27" ratio="15" rot="SR0" align="center"/>
+<attribute name="NAME" x="6.51" y="2.3" size="0.6096" layer="25" ratio="15" rot="SR0" align="center"/>
+<attribute name="VALUE" x="6.46" y="2.35" size="0.4064" layer="27" ratio="15" rot="SR0" align="center"/>
 </element>
 <element name="C67" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" package="C0603" package3d_urn="urn:adsk.eagle:package:37148732/7" value="10uF" x="6.4" y="-1.4" smashed="yes" rot="R180">
 <attribute name="DIGI" value="490-GRT188C81A106ME13JCT-ND" x="6.4" y="-1.4" size="1.778" layer="27" rot="R180" display="off"/>
@@ -27841,12 +27842,12 @@ design rules under a new name.</description>
 <attribute name="NAME" x="28.5" y="7.9" size="0.6096" layer="26" ratio="15" rot="MR180" align="center"/>
 <attribute name="VALUE" x="28.5" y="7.9" size="0.5" layer="28" ratio="15" rot="MR180" align="center"/>
 </element>
-<element name="U16" library="5-Drivers, Receivers, Transceivers" package="SOT-583" value="THVD1426DRLR" x="9.1" y="22.5" smashed="yes" rot="R180">
+<element name="U16" library="5-Drivers, Receivers, Transceivers" package="SOT-583" value="THVD1426DRLR" x="9.1" y="22.5" populate="no" smashed="yes" rot="R180">
 <attribute name="DIGI" value="296-THVD1426DRLRCT-ND" x="9.1" y="22.5" size="1.778" layer="27" rot="R180" display="off"/>
 <attribute name="NAME" x="9.1" y="22.5" size="0.6096" layer="25" font="vector" ratio="15" rot="R180" align="center"/>
 <attribute name="VALUE" x="9.1" y="22.75" size="0.22" layer="27" font="vector" ratio="15" rot="R270" align="center"/>
 </element>
-<element name="U18" library="4-protection circuits" library_urn="urn:adsk.eagle:library:37924745" package="SOT_SM712-M" package3d_urn="urn:adsk.eagle:package:37924758/4" value="SM712" x="13.3" y="23.6" smashed="yes" rot="R270">
+<element name="U18" library="4-protection circuits" library_urn="urn:adsk.eagle:library:37924745" package="SOT_SM712-M" package3d_urn="urn:adsk.eagle:package:37924758/4" value="SM712" x="13.3" y="23.6" populate="no" smashed="yes" rot="R270">
 <attribute name="DESCRIPTION" value=" 26V, 14V Clamp 17A (8/20µs) Ipp Tvs Diode Surface Mount SOT-23-3 " x="13.3" y="23.6" size="1.778" layer="27" rot="R270" display="off"/>
 <attribute name="DIGI" value="1655-SM712CT-ND" x="13.3" y="23.6" size="1.778" layer="27" rot="R270" display="off"/>
 <attribute name="DIGI-KEY_PART_NUMBER" value="CDSOT23-SM712TR-ND" x="13.3" y="23.6" size="1.778" layer="27" rot="R270" display="off"/>
@@ -27858,7 +27859,7 @@ design rules under a new name.</description>
 <attribute name="PURCHASE-URL" value="https://pricing.snapeda.com/search/part/CDSOT23-SM712/?ref=eda" x="13.3" y="23.6" size="1.778" layer="27" rot="R270" display="off"/>
 <attribute name="VALUE" x="13.3" y="23.6" size="0.6096" layer="27" font="vector" ratio="15" rot="R270" align="center"/>
 </element>
-<element name="R97" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" package="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="10K" x="9.2" y="20.3" smashed="yes" rot="R180">
+<element name="R97" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" package="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="10K" x="9.2" y="20.3" populate="no" smashed="yes" rot="R180">
 <attribute name="DIGI" value="RMCF0603FT10K0CT-ND" x="7.4" y="20.3" size="1.778" layer="27" rot="R180" display="off"/>
 <attribute name="NAME" x="9.2" y="20.3" size="0.6096" layer="25" ratio="15" rot="R180" align="center"/>
 <attribute name="NAME" x="9.2" y="20.3" size="1.27" layer="35" rot="R180" align="center"/>
@@ -27870,61 +27871,61 @@ design rules under a new name.</description>
 <attribute name="NAME" x="2.6" y="20.3" size="1.27" layer="35" rot="R180" align="center"/>
 <attribute name="VALUE" x="2.6" y="20.3" size="0.6096" layer="27" ratio="15" rot="R180" align="center"/>
 </element>
-<element name="R99" library="t-rcl" package="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="10R" x="6.7" y="22.8" smashed="yes" rot="R90">
+<element name="R99" library="t-rcl" package="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="10R" x="6.7" y="22.8" populate="no" smashed="yes" rot="R90">
 <attribute name="DIGI" value="YAG1291CT-ND" x="6.7" y="22.8" size="1.778" layer="27" rot="R90" display="off"/>
 <attribute name="NAME" x="6.7" y="22.8" size="0.6096" layer="25" ratio="15" rot="R90" align="center"/>
 <attribute name="NAME" x="6.7" y="22.8" size="1.27" layer="35" rot="R90" align="center"/>
 <attribute name="VALUE" x="6.7" y="22.8" size="0.6096" layer="27" ratio="15" rot="R90" align="center"/>
 </element>
-<element name="R101" library="t-rcl" package="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="10R" x="3.3" y="22.8" smashed="yes" rot="R270">
+<element name="R101" library="t-rcl" package="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="10R" x="3.3" y="22.8" populate="no" smashed="yes" rot="R270">
 <attribute name="DIGI" value="YAG1291CT-ND" x="3.3" y="22.8" size="1.778" layer="27" rot="R270" display="off"/>
 <attribute name="NAME" x="3.3" y="22.8" size="0.6096" layer="25" ratio="15" rot="R270" align="center"/>
 <attribute name="NAME" x="3.3" y="22.8" size="1.27" layer="35" rot="R270" align="center"/>
 <attribute name="VALUE" x="3.3" y="22.8" size="0.6096" layer="27" ratio="15" rot="R270" align="center"/>
 </element>
-<element name="R102" library="t-rcl" package="R0805" package3d_urn="urn:adsk.eagle:package:37148727/7" value="120R" x="16" y="23.2" smashed="yes" rot="R270">
+<element name="R102" library="t-rcl" package="R0805" package3d_urn="urn:adsk.eagle:package:37148727/7" value="120R" x="16" y="23.2" populate="no" smashed="yes" rot="R270">
 <attribute name="DIGI" value="2019-RK73B2ATTD121JCT-ND" x="22.3" y="21.9" size="1.778" layer="27" rot="R270" display="off"/>
 <attribute name="NAME" x="16" y="23.2" size="0.6096" layer="25" ratio="15" rot="R270" align="center"/>
 <attribute name="NAME" x="16" y="23.2" size="1.27" layer="35" rot="R270" align="center"/>
 <attribute name="VALUE" x="16" y="23.2" size="0.6096" layer="27" ratio="15" rot="R270" align="center"/>
 </element>
-<element name="R104" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" package="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="4.7K" x="16.6" y="16.1" smashed="yes" rot="R90">
+<element name="R104" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" package="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="4.7K" x="16.6" y="16.1" populate="no" smashed="yes" rot="R90">
 <attribute name="DIGI" value="RMCF0603FT4K70CT-ND" x="11.5" y="17.7" size="1.778" layer="27" rot="R90" display="off"/>
 <attribute name="NAME" x="16.6" y="16.1" size="0.6096" layer="25" ratio="15" rot="R90" align="center"/>
 <attribute name="NAME" x="16.6" y="16.1" size="1.27" layer="35" rot="R90" align="center"/>
 <attribute name="VALUE" x="16.6" y="16.1" size="0.6096" layer="27" ratio="15" rot="R90" align="center"/>
 </element>
-<element name="R106" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" package="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="4.7K" x="11.5" y="16.1" smashed="yes" rot="R270">
+<element name="R106" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" package="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="4.7K" x="11.5" y="16.1" populate="no" smashed="yes" rot="R270">
 <attribute name="DIGI" value="RMCF0603FT4K70CT-ND" x="16.6" y="14.5" size="1.778" layer="27" rot="R270" display="off"/>
 <attribute name="NAME" x="11.5" y="16.1" size="0.6096" layer="25" ratio="15" rot="R270" align="center"/>
 <attribute name="NAME" x="11.5" y="16.1" size="1.27" layer="35" rot="R270" align="center"/>
 <attribute name="VALUE" x="11.5" y="16.1" size="0.6096" layer="27" ratio="15" rot="R270" align="center"/>
 </element>
-<element name="R107" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" package="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="20" x="13.2" y="16.1" smashed="yes" rot="R90">
+<element name="R107" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" package="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="20" x="13.2" y="16.1" populate="no" smashed="yes" rot="R90">
 <attribute name="DIGI" value="RNCP0603FTD20R0CT-ND" x="13.2" y="16.1" size="1.778" layer="27" rot="R90" display="off"/>
 <attribute name="NAME" x="13.2" y="16.1" size="0.6096" layer="25" ratio="15" rot="R90" align="center"/>
 <attribute name="NAME" x="13.2" y="16.1" size="1.27" layer="35" rot="R90" align="center"/>
 <attribute name="VALUE" x="13.2" y="16.1" size="0.6096" layer="27" ratio="15" rot="R90" align="center"/>
 </element>
-<element name="R108" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" package="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="20" x="14.9" y="16.1" smashed="yes" rot="R90">
+<element name="R108" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" package="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="20" x="14.9" y="16.1" populate="no" smashed="yes" rot="R90">
 <attribute name="DIGI" value="RNCP0603FTD20R0CT-ND" x="14.9" y="16.1" size="1.778" layer="27" rot="R90" display="off"/>
 <attribute name="NAME" x="14.9" y="16.1" size="0.6096" layer="25" ratio="15" rot="R90" align="center"/>
 <attribute name="NAME" x="14.9" y="16.1" size="1.27" layer="35" rot="R90" align="center"/>
 <attribute name="VALUE" x="14.9" y="16.1" size="0.6096" layer="27" ratio="15" rot="R90" align="center"/>
 </element>
-<element name="R109" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" package="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="4.7K" x="1.6" y="22.8" smashed="yes" rot="R90">
+<element name="R109" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" package="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="4.7K" x="1.6" y="22.8" populate="no" smashed="yes" rot="R90">
 <attribute name="DIGI" value="RMCF0603FT4K70CT-ND" x="1.6" y="24.4" size="1.778" layer="27" rot="R90" display="off"/>
 <attribute name="NAME" x="1.6" y="22.8" size="0.6096" layer="25" ratio="15" rot="R90" align="center"/>
 <attribute name="NAME" x="1.6" y="22.8" size="1.27" layer="35" rot="R90" align="center"/>
 <attribute name="VALUE" x="1.6" y="22.8" size="0.6096" layer="27" ratio="15" rot="R90" align="center"/>
 </element>
-<element name="R110" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" package="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="4.7K" x="5" y="22.8" smashed="yes" rot="R270">
+<element name="R110" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" package="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="4.7K" x="5" y="22.8" populate="no" smashed="yes" rot="R270">
 <attribute name="DIGI" value="RMCF0603FT4K70CT-ND" x="5" y="21.2" size="1.778" layer="27" rot="R270" display="off"/>
 <attribute name="NAME" x="5" y="22.8" size="0.6096" layer="25" ratio="15" rot="R270" align="center"/>
 <attribute name="NAME" x="5" y="22.8" size="1.27" layer="35" rot="R270" align="center"/>
 <attribute name="VALUE" x="5" y="22.8" size="0.6096" layer="27" ratio="15" rot="R270" align="center"/>
 </element>
-<element name="C39" library="t-rcl" package="C0603" package3d_urn="urn:adsk.eagle:package:37148732/7" value="0.1uF" x="5.9" y="20.3" smashed="yes" rot="R180">
+<element name="C39" library="t-rcl" package="C0603" package3d_urn="urn:adsk.eagle:package:37148732/7" value="0.1uF" x="5.9" y="20.3" populate="no" smashed="yes" rot="R180">
 <attribute name="DIGI" value="399-C0603C104K1RACAUTOCT-ND" x="4.8" y="20.3" size="1.778" layer="27" rot="R180" display="off"/>
 <attribute name="NAME" x="5.9" y="20.3" size="0.6096" layer="25" ratio="15" rot="R180" align="center"/>
 <attribute name="NAME" x="5.9" y="20.3" size="1.27" layer="35" rot="R180" align="center"/>
@@ -28036,7 +28037,7 @@ design rules under a new name.</description>
 <attribute name="NAME" x="22.3" y="3.8" size="0.6096" layer="25" ratio="15" rot="SR180" align="center"/>
 <attribute name="VALUE" x="22.3" y="3.8" size="0.4" layer="27" ratio="15" rot="SR0" align="center"/>
 </element>
-<element name="U3" library="4-INTERFACE" library_urn="urn:adsk.eagle:library:50260686" package="HVQFN24_SOT616-3_NXP" package3d_urn="urn:adsk.eagle:package:50260698/2" value="SC16IS750IBS,128" x="12.6" y="11.4" smashed="yes">
+<element name="U3" library="4-INTERFACE" library_urn="urn:adsk.eagle:library:50260686" package="HVQFN24_SOT616-3_NXP" package3d_urn="urn:adsk.eagle:package:50260698/2" value="SC16IS750IBS,128" x="12.6" y="11.4" populate="no" smashed="yes">
 <attribute name="COPYRIGHT" value="Copyright (C) 2025 Ultra Librarian. All rights reserved." x="12.6" y="11.4" size="1.778" layer="27" display="off"/>
 <attribute name="DIGI" value="568-13253-1-ND" x="12.6" y="11.4" size="1.778" layer="27" display="off"/>
 <attribute name="MANUFACTURER_NAME" value="NXP" x="12.6" y="11.4" size="1.778" layer="27" display="off"/>
@@ -28045,31 +28046,31 @@ design rules under a new name.</description>
 <attribute name="TYPE" value="Interface" x="12.6" y="11.4" size="1.778" layer="27" display="off"/>
 <attribute name="VALUE" x="12.6" y="11.4" size="0.3" layer="27" ratio="15" rot="SR45" align="center"/>
 </element>
-<element name="R59" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" package="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="0" x="12.7" y="6.6" smashed="yes" rot="R90">
+<element name="R59" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" package="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="0" x="12.7" y="6.6" populate="no" smashed="yes" rot="R90">
 <attribute name="DIGI" value="RMCF0603ZT0R00CT-ND" x="12.7" y="6.6" size="1.778" layer="27" rot="R90" display="off"/>
 <attribute name="NAME" x="12.7" y="6.6" size="0.6096" layer="25" ratio="15" rot="R90" align="center"/>
 <attribute name="NAME" x="12.7" y="6.6" size="1.27" layer="35" rot="R90" align="center"/>
 <attribute name="VALUE" x="12.7" y="6.6" size="0.6096" layer="27" ratio="15" rot="R90" align="center"/>
 </element>
-<element name="R60" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" package="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="0" x="14.4" y="6.6" smashed="yes" rot="R90">
+<element name="R60" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" package="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="0" x="14.4" y="6.6" populate="no" smashed="yes" rot="R90">
 <attribute name="DIGI" value="RMCF0603ZT0R00CT-ND" x="14.4" y="6.6" size="1.778" layer="27" rot="R90" display="off"/>
 <attribute name="NAME" x="14.4" y="6.6" size="0.6096" layer="25" ratio="15" rot="R90" align="center"/>
 <attribute name="NAME" x="14.4" y="6.6" size="1.27" layer="35" rot="R90" align="center"/>
 <attribute name="VALUE" x="14.4" y="6.6" size="0.6096" layer="27" ratio="15" rot="R90" align="center"/>
 </element>
-<element name="R72" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" package="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="10K" x="9.8" y="16.1" smashed="yes" rot="R90">
+<element name="R72" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" package="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="10K" x="9.8" y="16.1" populate="no" smashed="yes" rot="R90">
 <attribute name="DIGI" value="RMCF0603FT10K0CT-ND" x="9.8" y="16.1" size="1.778" layer="27" rot="R90" display="off"/>
 <attribute name="NAME" x="9.8" y="16.1" size="0.6096" layer="25" ratio="15" rot="R90" align="center"/>
 <attribute name="NAME" x="9.8" y="16.1" size="1.27" layer="35" rot="R90" align="center"/>
 <attribute name="VALUE" x="9.8" y="16.1" size="0.6096" layer="27" ratio="15" rot="R90" align="center"/>
 </element>
-<element name="R74" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" package="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="0" x="6.8" y="9.2" smashed="yes">
+<element name="R74" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" package="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="0" x="6.8" y="9.2" populate="no" smashed="yes">
 <attribute name="DIGI" value="RMCF0603ZT0R00CT-ND" x="6.8" y="9.2" size="1.778" layer="27" display="off"/>
 <attribute name="NAME" x="6.8" y="9.2" size="0.6096" layer="25" ratio="15" align="center"/>
 <attribute name="NAME" x="6.8" y="9.2" size="1.27" layer="35" align="center"/>
 <attribute name="VALUE" x="6.8" y="9.2" size="0.6096" layer="27" ratio="15" align="center"/>
 </element>
-<element name="R75" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" package="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="0" x="6.8" y="7.5" smashed="yes" rot="R180">
+<element name="R75" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" package="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="0" x="6.8" y="7.5" populate="no" smashed="yes" rot="R180">
 <attribute name="DIGI" value="RMCF0603ZT0R00CT-ND" x="6.8" y="7.5" size="1.778" layer="27" rot="R180" display="off"/>
 <attribute name="NAME" x="6.8" y="7.5" size="0.6096" layer="25" ratio="15" rot="R180" align="center"/>
 <attribute name="NAME" x="6.8" y="7.5" size="1.27" layer="35" rot="R180" align="center"/>
@@ -28081,19 +28082,19 @@ design rules under a new name.</description>
 <attribute name="NAME" x="6.8" y="5.8" size="1.27" layer="35" rot="R180" align="center"/>
 <attribute name="VALUE" x="6.8" y="5.8" size="0.6096" layer="27" ratio="15" rot="R180" align="center"/>
 </element>
-<element name="C41" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" package="C0603" package3d_urn="urn:adsk.eagle:package:37148732/7" value="0.1uF" x="6.8" y="10.9" smashed="yes" rot="R180">
+<element name="C41" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" package="C0603" package3d_urn="urn:adsk.eagle:package:37148732/7" value="0.1uF" x="6.8" y="10.9" populate="no" smashed="yes" rot="R180">
 <attribute name="DIGI" value="399-C0603C104K1RACAUTOCT-ND" x="6.8" y="10.9" size="1.778" layer="27" rot="R180" display="off"/>
 <attribute name="NAME" x="6.8" y="10.9" size="0.6096" layer="25" ratio="15" rot="R180" align="center"/>
 <attribute name="NAME" x="6.8" y="10.9" size="1.27" layer="35" rot="R180" align="center"/>
 <attribute name="VALUE" x="6.8" y="10.9" size="0.6096" layer="27" ratio="15" rot="R180" align="center"/>
 </element>
-<element name="R77" library="3-rcl" package="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="1M" x="7.9" y="14.1" smashed="yes" rot="R90">
+<element name="R77" library="3-rcl" package="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="1M" x="7.9" y="14.1" populate="no" smashed="yes" rot="R90">
 <attribute name="DIGI" value="P1.00MHCT-ND" x="7.9" y="14.1" size="1.778" layer="27" rot="R90" display="off"/>
 <attribute name="NAME" x="7.9" y="14.1" size="0.6096" layer="25" ratio="15" rot="R90" align="center"/>
 <attribute name="NAME" x="7.9" y="14.1" size="1.27" layer="35" rot="R90" align="center"/>
 <attribute name="VALUE" x="7.9" y="14.1" size="0.6096" layer="27" ratio="15" rot="R90" align="center"/>
 </element>
-<element name="R49" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" package="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="1K" x="16.1" y="6.6" smashed="yes" rot="R90">
+<element name="R49" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" package="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="1K" x="16.1" y="6.6" populate="no" smashed="yes" rot="R90">
 <attribute name="DIGI" value="RMCF0603FT1K00CT-ND" x="16.1" y="6.6" size="1.778" layer="27" rot="R90" display="off"/>
 <attribute name="NAME" x="16.1" y="6.6" size="0.6096" layer="25" ratio="15" rot="R90" align="center"/>
 <attribute name="NAME" x="16.1" y="6.6" size="1.27" layer="35" rot="R90" align="center"/>
@@ -28105,19 +28106,19 @@ design rules under a new name.</description>
 <attribute name="NAME" x="11" y="6.6" size="1.27" layer="35" rot="R270" align="center"/>
 <attribute name="VALUE" x="11" y="6.6" size="0.6096" layer="27" ratio="15" rot="R270" align="center"/>
 </element>
-<element name="R57" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" package="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="0" x="9.3" y="6.6" smashed="yes" rot="R270">
+<element name="R57" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" package="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="0" x="9.3" y="6.6" populate="no" smashed="yes" rot="R270">
 <attribute name="DIGI" value="RMCF0603ZT0R00CT-ND" x="9.3" y="4.9" size="1.778" layer="27" rot="R270" display="off"/>
 <attribute name="NAME" x="9.3" y="6.6" size="0.6096" layer="25" ratio="15" rot="R270" align="center"/>
 <attribute name="NAME" x="9.3" y="6.6" size="1.27" layer="35" rot="R270" align="center"/>
 <attribute name="VALUE" x="9.3" y="6.6" size="0.6096" layer="27" ratio="15" rot="R270" align="center"/>
 </element>
-<element name="C46" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" package="C0603" package3d_urn="urn:adsk.eagle:package:37148732/7" value="27pF" x="3.6" y="16.8" smashed="yes" rot="R180">
+<element name="C46" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" package="C0603" package3d_urn="urn:adsk.eagle:package:37148732/7" value="27pF" x="3.6" y="16.8" populate="no" smashed="yes" rot="R180">
 <attribute name="DIGI" value="399-16001-1-ND" x="3.6" y="16.8" size="1.778" layer="27" rot="R180" display="off"/>
 <attribute name="NAME" x="3.6" y="16.8" size="0.6096" layer="25" ratio="15" rot="R180" align="center"/>
 <attribute name="NAME" x="3.6" y="16.8" size="1.27" layer="35" rot="R180" align="center"/>
 <attribute name="VALUE" x="3.6" y="16.8" size="0.6096" layer="27" ratio="15" rot="R180" align="center"/>
 </element>
-<element name="C42" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" package="C0603" package3d_urn="urn:adsk.eagle:package:37148732/7" value="27pF" x="2.8" y="13.8" smashed="yes" rot="R90">
+<element name="C42" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" package="C0603" package3d_urn="urn:adsk.eagle:package:37148732/7" value="27pF" x="2.8" y="13.8" populate="no" smashed="yes" rot="R90">
 <attribute name="DIGI" value="399-16001-1-ND" x="2.8" y="13.8" size="1.778" layer="27" rot="R90" display="off"/>
 <attribute name="NAME" x="2.8" y="13.8" size="0.6096" layer="25" ratio="15" rot="R90" align="center"/>
 <attribute name="NAME" x="2.8" y="13.8" size="1.27" layer="35" rot="R90" align="center"/>
@@ -28126,13 +28127,13 @@ design rules under a new name.</description>
 <element name="SJ3" library="4-jumper" package="JUMPER-SMD2" value="SJ-Estaño" x="16" y="20.7" populate="no" smashed="yes" rot="R270">
 <attribute name="DIGI" value="NC" x="16" y="20.7" size="1.778" layer="27" rot="R270" display="off"/>
 </element>
-<element name="L10" library="4-rcl" package="0402-MIN" package3d_urn="urn:adsk.eagle:package:45431781/4" value="0" x="-34.80840625" y="19.78726875" smashed="yes" rot="MR180">
+<element name="L10" library="4-rcl" package="0402-MIN" package3d_urn="urn:adsk.eagle:package:45431781/4" value="0" x="-34.80840625" y="19.78726875" populate="no" smashed="yes" rot="MR180">
 <attribute name="DIGI" value="541-0.0YBCT-ND" x="-34.80840625" y="19.78726875" size="1.778" layer="28" rot="MR180" display="off"/>
 <attribute name="NAME" x="-34.85840625" y="19.78726875" size="0.6096" layer="26" ratio="15" rot="MR180" align="center"/>
 <attribute name="NAME" x="-34.80840625" y="19.78726875" size="1.27" layer="36" rot="MR180" align="center"/>
 <attribute name="VALUE" x="-34.80840625" y="19.78726875" size="0.5" layer="28" ratio="15" rot="MR180" align="center"/>
 </element>
-<element name="L4" library="4-rcl" package="0402-MIN" package3d_urn="urn:adsk.eagle:package:45431781/4" value="47nH" x="-39.45026875" y="19.83" smashed="yes" rot="MR130">
+<element name="L4" library="4-rcl" package="0402-MIN" package3d_urn="urn:adsk.eagle:package:45431781/4" value="47nH" x="-39.45026875" y="19.83" populate="no" smashed="yes" rot="MR130">
 <attribute name="DIGI" value="490-LQG15WH47NJ02DCT-ND" x="-39.45026875" y="19.83" size="1.778" layer="28" rot="MR130" display="off"/>
 <attribute name="NAME" x="-39.45026875" y="19.83" size="0.6096" layer="26" ratio="15" rot="MR130" align="center"/>
 <attribute name="NAME" x="-39.45026875" y="19.83" size="1.27" layer="36" rot="MR130" align="center"/>
@@ -28165,7 +28166,7 @@ design rules under a new name.</description>
 <attribute name="MANUFACTURER_NAME" value="C&amp;K Components" x="1.6" y="1.2" size="1.778" layer="28" rot="MR0" display="off"/>
 <attribute name="MANUFACTURER_PART_NUMBER" value="PTS815 SJK 250 SMTR LFS" x="1.6" y="1.2" size="1.778" layer="28" rot="MR0" display="off"/>
 <attribute name="NAME" x="1.6" y="1.2" size="0.6" layer="26" ratio="15" rot="SMR0" align="center"/>
-<attribute name="VALUE" x="1.6" y="1.2" size="0.6" layer="28" ratio="15" rot="SMR0" align="center"/>
+<attribute name="VALUE" x="1.7" y="-0.25" size="0.4064" layer="28" ratio="15" rot="SMR0" align="center"/>
 </element>
 <element name="U9" library="5-REGULADOR -SWITCHING" library_urn="urn:adsk.eagle:library:44967511" package="SO-8-DDA_TEX" package3d_urn="urn:adsk.eagle:package:50479750/1" override_package3d_urn="urn:adsk.eagle:package:50681109/2" override_package_urn="urn:adsk.eagle:footprint:50479746/1" value="LM5012QDDARQ1" x="20" y="-5.1" smashed="yes" rot="R180">
 <attribute name="COPYRIGHT" value="Copyright (C) 2025 Ultra Librarian. All rights reserved." x="20" y="-5.1" size="1.778" layer="27" rot="R180" display="off"/>
@@ -28236,7 +28237,7 @@ design rules under a new name.</description>
 <attribute name="MANUFACTURER_NAME" value="Kemet" x="3.4" y="-13.65" size="1.778" layer="28" rot="MR270" display="off"/>
 <attribute name="MANUFACTURER_PART_NUMBER" value="T520H827M010ATE070" x="3.4" y="-13.65" size="1.778" layer="28" rot="MR270" display="off"/>
 <attribute name="NAME" x="3.4" y="-13.8" size="0.7" layer="26" font="vector" ratio="14" rot="SMR0" align="center"/>
-<attribute name="VALUE" x="3.4" y="-13.65" size="0.7" layer="28" font="vector" ratio="14" rot="SMR0" align="center"/>
+<attribute name="VALUE" x="3.4" y="-13.85" size="0.7" layer="28" font="vector" ratio="14" rot="SMR0" align="center"/>
 </element>
 <element name="R31" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" package="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="10K" x="-1.35" y="11.15" smashed="yes" rot="R180">
 <attribute name="DIGI" value="RMCF0603FT10K0CT-ND" x="-1.35" y="11.15" size="1.778" layer="27" rot="R180" display="off"/>
@@ -28258,7 +28259,7 @@ design rules under a new name.</description>
 <element name="GND," library="8-testpad" library_urn="urn:adsk.eagle:library:50999982" package="HOLE-0.8MM" package3d_urn="urn:adsk.eagle:package:50999988/1" value="PTR1-" x="24.1" y="-16.9" populate="no" smashed="yes">
 <attribute name="DIGI" value="?" x="24.1" y="-16.9" size="1.778" layer="27" display="off"/>
 </element>
-<element name="J3" library="5-RF CONNECTOR" package="732515460" package3d_urn="urn:adsk.eagle:package:45400855/2" value="732515460" x="-38.5805" y="23.2" smashed="yes" rot="R270">
+<element name="J3" library="5-RF CONNECTOR" package="732515460" package3d_urn="urn:adsk.eagle:package:45400855/2" value="732515460" x="-38.5805" y="23.2" populate="no" smashed="yes" rot="R270">
 <attribute name="DIGI" value="900-0732514432-ND" x="-38.5805" y="23.2" size="1.778" layer="27" rot="R270" display="off"/>
 <attribute name="NAME" x="-38.9615" y="29.804" size="0.8128" layer="25" font="vector" ratio="14" rot="R270"/>
 <attribute name="VALUE" x="-39.2155" y="33.008" size="0.8128" layer="27" font="vector" ratio="14" rot="R270"/>
@@ -28340,7 +28341,7 @@ design rules under a new name.</description>
 <attribute name="TP_SIGNAL_NAME" value="" x="-29" y="2.95" size="1.778" layer="27" display="off"/>
 <attribute name="VALUE" x="-29.635" y="2.188" size="0.0254" layer="27"/>
 </element>
-<element name="5V1" library="5-testpad" library_urn="urn:adsk.eagle:library:40716132" package="TP14R" package3d_urn="urn:adsk.eagle:package:27966/1" value="PTR1TP14R" x="16.6" y="13.7" smashed="yes">
+<element name="5V1" library="5-testpad" library_urn="urn:adsk.eagle:library:40716132" package="TP14R" package3d_urn="urn:adsk.eagle:package:27966/1" value="PTR1TP14R" x="16.6" y="13.7" populate="no" smashed="yes">
 <attribute name="NAME" x="15.8499" y="14.5001" size="1.27" layer="25"/>
 <attribute name="POPULARITY" value="1" x="16.6" y="13.7" size="0.8128" layer="27" font="vector" ratio="16" display="off"/>
 <attribute name="TP_SIGNAL_NAME" value="" x="16.6" y="13.7" size="0.8128" layer="27" font="vector" ratio="16" display="off"/>
@@ -28358,7 +28359,7 @@ design rules under a new name.</description>
 <attribute name="NAME" x="-2.2" y="8.6" size="1.27" layer="25" rot="R270" align="center"/>
 <attribute name="VALUE" x="-2.2" y="8.6" size="1.27" layer="27" rot="R270" align="center"/>
 </element>
-<element name="SJ2" library="4-jumper" package="JUMPER-SMD2" value="SJ-Estaño" x="0.95" y="12.7" smashed="yes" rot="R90">
+<element name="SJ2" library="4-jumper" package="JUMPER-SMD2" value="SJ-Estaño" x="0.95" y="12.7" populate="no" smashed="yes" rot="R90">
 <attribute name="DIGI" value="NC" x="0.95" y="12.7" size="1.778" layer="27" rot="R90" display="off"/>
 </element>
 <element name="R40" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" package="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="10K" x="2.35" y="11.1" populate="no" smashed="yes">
@@ -28391,11 +28392,11 @@ design rules under a new name.</description>
 <attribute name="NAME" x="9.51" y="18.6" size="1.27" layer="35" align="center"/>
 <attribute name="VALUE" x="9.51" y="18.6" size="1.27" layer="27" align="center"/>
 </element>
-<element name="R46" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" package="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="0" x="12.8" y="18.63" populate="no" smashed="yes">
+<element name="R46" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" package="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="0" x="12.8" y="18.63" smashed="yes">
 <attribute name="DIGI" value="RMCF0603ZT0R00CT-ND" x="12.8" y="18.63" size="1.778" layer="27" display="off"/>
-<attribute name="NAME" x="12.8" y="18.63" size="1.27" layer="25" align="center"/>
+<attribute name="NAME" x="12.8" y="18.63" size="0.6096" layer="25" align="center"/>
 <attribute name="NAME" x="12.8" y="18.63" size="1.27" layer="35" align="center"/>
-<attribute name="VALUE" x="12.8" y="18.63" size="1.27" layer="27" align="center"/>
+<attribute name="VALUE" x="12.8" y="18.63" size="0.8128" layer="27" align="center"/>
 </element>
 </elements>
 <signals>

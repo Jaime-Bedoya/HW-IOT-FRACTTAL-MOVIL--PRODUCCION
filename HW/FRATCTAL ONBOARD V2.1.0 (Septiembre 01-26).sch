@@ -56494,8 +56494,9 @@ Feel free to contact us at &lt;a href="mailto:Support@PCBLayout.com"&gt;Support@
 <attribute name="UNTITLED" value=""/>
 </attributes>
 <variantdefs>
-<variantdef name="Produccion" current="yes"/>
+<variantdef name="Produccion"/>
 <variantdef name="PIck_Place_Prototipos"/>
+<variantdef name="Produccion_Sin_Modbus" current="yes"/>
 </variantdefs>
 <classes>
 <class number="0" name="default" width="0" drill="0">
@@ -56571,6 +56572,7 @@ Feel free to contact us at &lt;a href="mailto:Support@PCBLayout.com"&gt;Support@
 <attribute name="DIGI" value="?"/>
 <attribute name="DIGIKEY_2" value="TC2030-IDC-ND"/>
 <variant name="Produccion" populate="no"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="+3V15" library="4-supply1" library_urn="urn:adsk.eagle:library:43159148" deviceset="+3V3" device=""/>
 <part name="GND21" library="supply1" deviceset="GND" device=""/>
@@ -56653,6 +56655,7 @@ Feel free to contact us at &lt;a href="mailto:Support@PCBLayout.com"&gt;Support@
 </part>
 <part name="J2" library="5-terminal block SMD" library_urn="urn:adsk.eagle:library:40731588" deviceset="2059-303/998-403" device="" package3d_urn="urn:adsk.eagle:package:40731593/4" value="2059-303">
 <attribute name="DIGI" value="2946-2059-303/998-403CT-ND"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="GND23" library="supply1" deviceset="GND" device=""/>
 <part name="R1" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="R-US_" device="R0805" package3d_urn="urn:adsk.eagle:package:37148727/7" value="0">
@@ -56663,10 +56666,12 @@ Feel free to contact us at &lt;a href="mailto:Support@PCBLayout.com"&gt;Support@
 <part name="R16" library="3-rcl" deviceset="R-US_" device="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="4.7K">
 <attribute name="DIGI" value="RMCF0603FT4K70CT-ND"/>
 <variant name="Produccion" populate="no"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="R5" library="3-rcl" deviceset="R-US_" device="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="4.7K">
 <attribute name="DIGI" value="RMCF0603FT4K70CT-ND"/>
 <variant name="Produccion" populate="no"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="L5" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="FERRITE" device="'''" package3d_urn="urn:adsk.eagle:package:37148727/7" value="600">
 <attribute name="DIGI" value="732-78279220601CT-ND"/>
@@ -56683,11 +56688,13 @@ Feel free to contact us at &lt;a href="mailto:Support@PCBLayout.com"&gt;Support@
 <attribute name="DI" value="?"/>
 <attribute name="DIGIKEY_2" value="NO ENSAMBLAR"/>
 <variant name="Produccion" populate="no"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="C15" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="C-EU" device="LEAST" package3d_urn="urn:adsk.eagle:package:45431781/4">
 <attribute name="DI" value="?"/>
 <attribute name="DIGIKEY_2" value="NO ENSAMBLAR"/>
 <variant name="Produccion" populate="no"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="GND11" library="supply1" deviceset="GND" device=""/>
 <part name="GND16" library="supply1" deviceset="GND" device=""/>
@@ -56728,6 +56735,7 @@ Feel free to contact us at &lt;a href="mailto:Support@PCBLayout.com"&gt;Support@
 <attribute name="DI" value="?"/>
 <attribute name="DIGIKEY_2" value="MH2029-121YCT-ND"/>
 <variant name="Produccion" populate="no"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="C25" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="C-EU" device="C0603" package3d_urn="urn:adsk.eagle:package:37148732/7" value="2.2uF">
 <attribute name="DIGI" value="490-12332-1-ND"/>
@@ -56764,22 +56772,26 @@ Feel free to contact us at &lt;a href="mailto:Support@PCBLayout.com"&gt;Support@
 <attribute name="DI" value="?"/>
 <attribute name="DIGIKEY_2" value=" RCLAMP0504FBTCTCT-ND"/>
 <variant name="Produccion" populate="no"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="GND76" library="supply1" deviceset="GND" device=""/>
 <part name="C30" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="C-EU" device="C0603" package3d_urn="urn:adsk.eagle:package:37148732/7" value="0.1uF">
 <attribute name="DI" value="399-C0603C104K1RACAUTOCT-ND"/>
 <variant name="Produccion" populate="no"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="GND79" library="supply1" deviceset="GND" device=""/>
 <part name="C31" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="C-EU" device="LEAST" package3d_urn="urn:adsk.eagle:package:45431781/4">
 <attribute name="DI" value="?"/>
 <attribute name="DIGIKEY_2" value="NO ENSAMBLAR"/>
 <variant name="Produccion" populate="no"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="C32" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="C-EU" device="LEAST" package3d_urn="urn:adsk.eagle:package:45431781/4">
 <attribute name="DI" value="?"/>
 <attribute name="DIGIKEY_2" value="NO ENSAMBLAR"/>
 <variant name="Produccion" populate="no"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="GND69" library="supply1" deviceset="GND" device=""/>
 <part name="GND70" library="supply1" deviceset="GND" device=""/>
@@ -56794,15 +56806,18 @@ Feel free to contact us at &lt;a href="mailto:Support@PCBLayout.com"&gt;Support@
 <part name="BOOT" library="testpad" library_urn="urn:adsk.eagle:library:385" deviceset="PTR1" device="B1,27" package3d_urn="urn:adsk.eagle:package:27944/2" value="PTR1B1,27">
 <attribute name="DI" value="?"/>
 <variant name="Produccion" populate="no"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="SJ1" library="4-jumper" deviceset="SJ" device="'''" value="SJ-Estaño">
 <attribute name="DI" value="?"/>
 <attribute name="DIGI" value="NC"/>
 <variant name="Produccion" populate="no"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="R94" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="R-US_" device="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="4.7K">
 <attribute name="DIGI" value="RMCF0603FT4K70CT-ND"/>
 <variant name="Produccion" populate="no"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="U$14" library="4-supply1" library_urn="urn:adsk.eagle:library:43159148" deviceset="+1.8V" device=""/>
 <part name="T5" library="4-Transistor-Prebias" deviceset="DDTC143ZCA-7-F" device="" package3d_urn="urn:adsk.eagle:package:38379710/3" value="DDTC143ZCA">
@@ -56851,6 +56866,7 @@ Feel free to contact us at &lt;a href="mailto:Support@PCBLayout.com"&gt;Support@
 <part name="R69" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="R-US_" device="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="0">
 <attribute name="DIGI" value="RMCF0603ZT0R00CT-ND"/>
 <variant name="Produccion" populate="no"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="R92" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="R-US_" device="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="0">
 <attribute name="DIGI" value="RMCF0603ZT0R00CT-ND"/>
@@ -56877,6 +56893,7 @@ Feel free to contact us at &lt;a href="mailto:Support@PCBLayout.com"&gt;Support@
 <part name="R54" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="R-US_" device="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="0">
 <attribute name="DIGI" value="RMCF0603ZT0R00CT-ND"/>
 <variant name="Produccion" populate="no"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="R55" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="R-US_" device="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="0">
 <attribute name="DIGI" value="RMCF0603ZT0R00CT-ND"/>
@@ -56890,18 +56907,22 @@ Feel free to contact us at &lt;a href="mailto:Support@PCBLayout.com"&gt;Support@
 </part>
 <part name="VBUS" library="testpad" library_urn="urn:adsk.eagle:library:385" deviceset="PTR1" device="B1,27" package3d_urn="urn:adsk.eagle:package:27944/2">
 <variant name="Produccion" populate="no"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="D-" library="testpad" library_urn="urn:adsk.eagle:library:385" deviceset="PTR1" device="B1,27" package3d_urn="urn:adsk.eagle:package:27944/2">
 <attribute name="DI" value="?"/>
 <variant name="Produccion" populate="no"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="D+" library="testpad" library_urn="urn:adsk.eagle:library:385" deviceset="PTR1" device="B1,27" package3d_urn="urn:adsk.eagle:package:27944/2">
 <attribute name="DI" value="?"/>
 <variant name="Produccion" populate="no"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="GND" library="testpad" library_urn="urn:adsk.eagle:library:385" deviceset="PTR1" device="B1,27" package3d_urn="urn:adsk.eagle:package:27944/2">
 <attribute name="DI" value="?"/>
 <variant name="Produccion" populate="no"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="GND57" library="supply1" deviceset="GND" device=""/>
 <part name="U$15" library="4-supply1" library_urn="urn:adsk.eagle:library:43159148" deviceset="+3V8" device=""/>
@@ -56923,6 +56944,7 @@ Feel free to contact us at &lt;a href="mailto:Support@PCBLayout.com"&gt;Support@
 </part>
 <part name="L10" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="L-US" device="LEAST" package3d_urn="urn:adsk.eagle:package:45431781/4" value="0">
 <attribute name="DIGI" value="541-0.0YBCT-ND"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="SUPPLY1" library="supply2" library_urn="urn:adsk.eagle:library:372" deviceset="PE" device=""/>
 <part name="SUPPLY2" library="supply2" library_urn="urn:adsk.eagle:library:372" deviceset="PE" device=""/>
@@ -56951,6 +56973,7 @@ Feel free to contact us at &lt;a href="mailto:Support@PCBLayout.com"&gt;Support@
 <part name="R34" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="R-US_" device="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="100k">
 <attribute name="DIGI" value="RMCF0603FT10K0CT-ND"/>
 <variant name="Produccion" populate="no"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="R35" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="R-US_" device="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="100K">
 <attribute name="DIGI" value="RMCF0603FT100KCT-ND"/>
@@ -56994,6 +57017,7 @@ Feel free to contact us at &lt;a href="mailto:Support@PCBLayout.com"&gt;Support@
 </part>
 <part name="L2" library="5-INDUCTOR" library_urn="urn:adsk.eagle:library:44967560" deviceset="ETQ-P3M3R3YFP" device="IND_PCC-M0530M_PAN-M" package3d_urn="urn:adsk.eagle:package:45382394/3" value="4.7uH">
 <attribute name="DIGI" value="P19757CT-ND"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="D7" library="WL-SFSW_1204" deviceset="WL-SFSW_1204" device="" override_package3d_urn="urn:adsk.eagle:package:45386976/2" override_package_urn="urn:adsk.eagle:footprint:45386977/1" override_locally_modified="yes">
 <attribute name="DIGI" value="732-11414-1-ND"/>
@@ -57001,26 +57025,33 @@ Feel free to contact us at &lt;a href="mailto:Support@PCBLayout.com"&gt;Support@
 <part name="C43" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="C-EU" device="LEAST" package3d_urn="urn:adsk.eagle:package:45431781/4" value="100pF">
 <attribute name="DIGI" value="399-17545-1-ND"/>
 <attribute name="DIGIKEY_2" value="NO ENSAMBLAR"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="L4" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="L-US" device="LEAST" package3d_urn="urn:adsk.eagle:package:45431781/4" value="47nH">
 <attribute name="DIGI" value="490-LQG15WH47NJ02DCT-ND"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="R8" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="R-US_" device="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="10">
 <attribute name="DIGI" value="RMCF0603FT10R0CT-ND"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="C51" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="C-EU" device="C0603" package3d_urn="urn:adsk.eagle:package:37148732/7" value="0.1uF">
 <attribute name="DIGI" value="399-C0603C104K1RACAUTOCT-ND"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="GND27" library="supply1" deviceset="GND" device=""/>
 <part name="U12" library="5-VOLTAGE-REFERENCE" library_urn="urn:adsk.eagle:library:45060830" deviceset="REF3030AIDBZRT" device="" package3d_urn="urn:adsk.eagle:package:45060833/2" value="REF3030">
 <attribute name="DIGI" value="296-26323-1-ND"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="C52" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="C-EU" device="C0603" package3d_urn="urn:adsk.eagle:package:37148732/7" value="0.1uF">
 <attribute name="DIGI" value="399-C0603C104K1RACAUTOCT-ND"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="U$29" library="4-supply1" library_urn="urn:adsk.eagle:library:43159148" deviceset="+3.0V" device=""/>
 <part name="C53" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="C-EU" device="C0603" package3d_urn="urn:adsk.eagle:package:37148732/7" value="1uF">
 <attribute name="DIGI" value="587-2400-1-ND"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="U$39" library="4-supply1" library_urn="urn:adsk.eagle:library:43159148" deviceset="+3V8" device=""/>
 <part name="U$40" library="4-supply1" library_urn="urn:adsk.eagle:library:43159148" deviceset="+3.0V" device=""/>
@@ -57030,10 +57061,12 @@ Feel free to contact us at &lt;a href="mailto:Support@PCBLayout.com"&gt;Support@
 <part name="R32" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="R-US_" device="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="0">
 <attribute name="DIGI" value="RMCF0603ZT0R00CT-ND"/>
 <variant name="Produccion" populate="no"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="R33" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="R-US_" device="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="0">
 <attribute name="DIGI" value="RMCF0603ZT0R00CT-ND"/>
 <variant name="Produccion" populate="no"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="+3V2" library="4-supply1" library_urn="urn:adsk.eagle:library:43159148" deviceset="+3V3" device=""/>
 <part name="BZ1" library="4-buzzer" library_urn="urn:adsk.eagle:library:38813186" deviceset="AST1028MK-03TRQ" device="&quot;" package3d_urn="urn:adsk.eagle:package:45400709/4" value="AST1028MK">
@@ -57047,18 +57080,22 @@ Feel free to contact us at &lt;a href="mailto:Support@PCBLayout.com"&gt;Support@
 <part name="C59" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="C-EU" device="C0603" package3d_urn="urn:adsk.eagle:package:37148732/7" value="0.1uF">
 <attribute name="DIGI" value="399-C0603C104K1RACAUTOCT-ND"/>
 <variant name="Produccion" populate="no"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="D8" library="WL-SMSW_1204" deviceset="WL-SMSW_1204" device="" override_package3d_urn="urn:adsk.eagle:package:45264597/2" override_package_urn="urn:adsk.eagle:footprint:45264598/1" override_locally_modified="yes">
 <attribute name="DIGI" value="732-5026-1-ND"/>
 </part>
 <part name="VIN" library="5-testpad" library_urn="urn:adsk.eagle:library:40716132" deviceset="PTR1" device="TP12R" package3d_urn="urn:adsk.eagle:package:27963/1" value="PTR1TP12R">
 <variant name="Produccion" populate="no"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="5V" library="5-testpad" library_urn="urn:adsk.eagle:library:40716132" deviceset="PTR1" device="TP15R" package3d_urn="urn:adsk.eagle:package:27968/1" value="PTR1TP15R">
 <variant name="Produccion" populate="no"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name=".GND" library="5-testpad" library_urn="urn:adsk.eagle:library:40716132" deviceset="PTR1" device="B1,27" package3d_urn="urn:adsk.eagle:package:27944/2">
 <variant name="Produccion" populate="no"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="GND66" library="supply1" deviceset="GND" device=""/>
 <part name="FRAME1" library="5-frames" deviceset="DOCFIELD" device=""/>
@@ -57073,6 +57110,7 @@ Feel free to contact us at &lt;a href="mailto:Support@PCBLayout.com"&gt;Support@
 <part name="P+14" library="supply1" library_urn="urn:adsk.eagle:library:371" deviceset="VCC" device=""/>
 <part name="XT1" library="4-XTAL" deviceset="830055293" device="" override_package3d_urn="urn:adsk.eagle:package:46781407/2" override_package_urn="urn:adsk.eagle:footprint:46781408/1" value="14.7456MHZ">
 <attribute name="DIGI" value="732-830055293CT-ND"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="GND82" library="supply1" deviceset="GND" device=""/>
 <part name="U8" library="4-LDO" library_urn="urn:adsk.eagle:library:38379921" deviceset="XC6220B331PR-G" device="SOT-89-5_TOR-M" package3d_urn="urn:adsk.eagle:package:50313939/3" value="XC6220B331">
@@ -57241,50 +57279,64 @@ Feel free to contact us at &lt;a href="mailto:Support@PCBLayout.com"&gt;Support@
 </part>
 <part name="U16" library="5-Drivers, Receivers, Transceivers" deviceset="THVD1426DRLR" device="">
 <attribute name="DIGI" value="296-THVD1426DRLRCT-ND"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="U18" library="4-protection circuits" library_urn="urn:adsk.eagle:library:37924745" deviceset="CDSOT23-SM712" device="SOT_SM712-M" package3d_urn="urn:adsk.eagle:package:37924758/4" value="SM712">
 <attribute name="DIGI" value="1655-SM712CT-ND"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="R97" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="R-US_" device="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="10K">
 <attribute name="DIGI" value="RMCF0603FT10K0CT-ND"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="R98" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="R-US_" device="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="10K">
 <attribute name="DIGI" value="YAG1236CT-ND"/>
 <variant name="Produccion" populate="no"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="G1" library="Power or GND " deviceset="GND_POWER" device=""/>
 <part name="G2" library="Power or GND " deviceset="GND_POWER" device=""/>
 <part name="R99" library="t-rcl" deviceset="R-EU_" device="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="10R">
 <attribute name="DIGI" value="YAG1291CT-ND"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="R101" library="t-rcl" deviceset="R-EU_" device="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="10R">
 <attribute name="DIGI" value="YAG1291CT-ND"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="G4" library="Power or GND " deviceset="GND_POWER" device=""/>
 <part name="R102" library="t-rcl" deviceset="R-EU_" device="R0805" package3d_urn="urn:adsk.eagle:package:37148727/7" value="120R">
 <attribute name="DIGI" value="2019-RK73B2ATTD121JCT-ND"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="R104" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="R-US_" device="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="4.7K">
 <attribute name="DIGI" value="RMCF0603FT4K70CT-ND"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="R106" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="R-US_" device="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="4.7K">
 <attribute name="DIGI" value="RMCF0603FT4K70CT-ND"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="R107" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="R-US_" device="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="20">
 <attribute name="DIGI" value="RNCP0603FTD20R0CT-ND"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="R108" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="R-US_" device="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="20">
 <attribute name="DIGI" value="RNCP0603FTD20R0CT-ND"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="R109" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="R-US_" device="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="4.7K">
 <attribute name="DIGI" value="RMCF0603FT4K70CT-ND"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="R110" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="R-US_" device="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="4.7K">
 <attribute name="DIGI" value="RMCF0603FT4K70CT-ND"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="G5" library="Power or GND " deviceset="GND_POWER" device=""/>
 <part name="C39" library="t-rcl" deviceset="C-EU" device="C0603" package3d_urn="urn:adsk.eagle:package:37148732/7" value="0.1uF">
 <attribute name="DIGI" value="399-C0603C104K1RACAUTOCT-ND"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="G6" library="Power or GND " deviceset="GND_POWER" device=""/>
 <part name="R26" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="R-US_" device="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="10K">
@@ -57360,28 +57412,36 @@ Feel free to contact us at &lt;a href="mailto:Support@PCBLayout.com"&gt;Support@
 <part name="U$23" library="4-supply1" library_urn="urn:adsk.eagle:library:43159148" deviceset="3V3/1" device=""/>
 <part name="U3" library="4-INTERFACE" library_urn="urn:adsk.eagle:library:50260686" deviceset="SC16IS750IBS,128" device="" package3d_urn="urn:adsk.eagle:package:50260698/2">
 <attribute name="DIGI" value="568-13253-1-ND"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="R59" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="R-US_" device="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="0">
 <attribute name="DIGI" value="RMCF0603ZT0R00CT-ND"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="R60" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="R-US_" device="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="0">
 <attribute name="DIGI" value="RMCF0603ZT0R00CT-ND"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="R72" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="R-US_" device="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="10K">
 <attribute name="DIGI" value="RMCF0603FT10K0CT-ND"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="R74" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="R-US_" device="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="0">
 <attribute name="DIGI" value="RMCF0603ZT0R00CT-ND"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="R75" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="R-US_" device="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="0">
 <attribute name="DIGI" value="RMCF0603ZT0R00CT-ND"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="R76" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="R-US_" device="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="0">
 <attribute name="DIGI" value="RMCF0603ZT0R00CT-ND"/>
 <variant name="Produccion" populate="no"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="C41" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="C-EU" device="C0603" package3d_urn="urn:adsk.eagle:package:37148732/7" value="0.1uF">
 <attribute name="DIGI" value="399-C0603C104K1RACAUTOCT-ND"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="U$7" library="4-supply1" library_urn="urn:adsk.eagle:library:43159148" deviceset="3V3/1" device=""/>
 <part name="U$38" library="4-supply1" library_urn="urn:adsk.eagle:library:43159148" deviceset="3V3/1" device=""/>
@@ -57392,43 +57452,54 @@ Feel free to contact us at &lt;a href="mailto:Support@PCBLayout.com"&gt;Support@
 <part name="GND59" library="supply1" library_urn="urn:adsk.eagle:library:371" deviceset="GND" device=""/>
 <part name="R77" library="3-rcl" deviceset="R-US_" device="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="1M">
 <attribute name="DIGI" value="P1.00MHCT-ND"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="R49" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="R-US_" device="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="1K">
 <attribute name="DIGI" value="RMCF0603FT1K00CT-ND"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="R56" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="R-US_" device="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="0">
 <attribute name="DIGI" value="RMCF0603ZT0R00CT-ND"/>
 <variant name="Produccion" populate="no"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="R57" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="R-US_" device="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="0">
 <attribute name="DIGI" value="RMCF0603ZT0R00CT-ND"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="GND63" library="supply1" deviceset="GND" device=""/>
 <part name="GND65" library="supply1" deviceset="GND" device=""/>
 <part name="GND67" library="supply1" deviceset="GND" device=""/>
 <part name="C46" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="C-EU" device="C0603" package3d_urn="urn:adsk.eagle:package:37148732/7" value="27pF">
 <attribute name="DIGI" value="399-16001-1-ND"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="C42" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="C-EU" device="C0603" package3d_urn="urn:adsk.eagle:package:37148732/7" value="27pF">
 <attribute name="DIGI" value="399-16001-1-ND"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="SJ3" library="4-jumper" deviceset="SJ" device="'''" value="SJ-Estaño">
 <attribute name="DIGI" value="NC"/>
 <variant name="Produccion" populate="no"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="GND77" library="supply1" deviceset="GND" device=""/>
 <part name="3V3" library="5-testpad" library_urn="urn:adsk.eagle:library:40716132" deviceset="PTR1" device="TP12R" package3d_urn="urn:adsk.eagle:package:27963/1" value="PTR1TP12R">
 <variant name="Produccion" populate="no"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="3V3/1" library="5-testpad" library_urn="urn:adsk.eagle:library:40716132" deviceset="PTR1" device="TP12R" package3d_urn="urn:adsk.eagle:package:27963/1" value="PTR1TP12R">
 <variant name="Produccion" populate="no"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="SJ5" library="4-jumper" deviceset="SJ" device="'''" value="SJ-Estaño">
 <attribute name="DIGI" value="NC"/>
 <variant name="Produccion" populate="no"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="ON/OFF_SUPPLY" library="5-testpad" library_urn="urn:adsk.eagle:library:40716132" deviceset="PTR1" device="TP09SQ" package3d_urn="urn:adsk.eagle:package:27957/1" value="PTR1TP09SQ">
 <variant name="Produccion" populate="no"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="U4" library="4-switch-omron" library_urn="urn:adsk.eagle:library:37149529" deviceset="PTS815_SJK_250_SMTR_LFS" device="SWITCH_SMTR_LFS-M" package3d_urn="urn:adsk.eagle:package:50466516/2" value="PTS815">
 <attribute name="DIGI" value="CKN12216-1-ND"/>
@@ -57469,6 +57540,7 @@ Feel free to contact us at &lt;a href="mailto:Support@PCBLayout.com"&gt;Support@
 </part>
 <part name="GND." library="5-testpad" library_urn="urn:adsk.eagle:library:40716132" deviceset="PTR1" device="TP15R" package3d_urn="urn:adsk.eagle:package:27968/1" value="PTR1TP15R">
 <variant name="Produccion" populate="no"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="GND10" library="supply1" deviceset="GND" device=""/>
 <part name="C47" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="C-EU" device="C0603" package3d_urn="urn:adsk.eagle:package:37148732/7" value="10nF">
@@ -57492,10 +57564,12 @@ Feel free to contact us at &lt;a href="mailto:Support@PCBLayout.com"&gt;Support@
 <part name="GND," library="8-testpad" library_urn="urn:adsk.eagle:library:50999982" deviceset="PTR1" device="-" package3d_urn="urn:adsk.eagle:package:50999988/1" value="PTR1-">
 <attribute name="DIGI" value="?"/>
 <variant name="Produccion" populate="no"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="GND87" library="supply1" deviceset="GND" device=""/>
 <part name="J3" library="5-RF CONNECTOR" deviceset="732515460" device="" package3d_urn="urn:adsk.eagle:package:45400855/2">
 <attribute name="DIGI" value="900-0732514432-ND"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="GND88" library="supply1" deviceset="GND" device=""/>
 <part name="J4" library="5-RF CONNECTOR" deviceset="732515460" device="" package3d_urn="urn:adsk.eagle:package:45400855/2">
@@ -57511,64 +57585,80 @@ Feel free to contact us at &lt;a href="mailto:Support@PCBLayout.com"&gt;Support@
 </spice>
 <attribute name="DIGI" value="RMCF0603FT10K0CT-ND"/>
 <variant name="Produccion" populate="no"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="C57" library="7-Super_Cap" deviceset="FC0H104ZFTBR24" device="" value="100mF/5.5V">
 <attribute name="DIGI" value="399-10939-1-ND"/>
 <variant name="Produccion" populate="no"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="D9" library="Diodes-2" deviceset="CESD5V0D1" device="" package3d_urn="urn:adsk.eagle:package:10898395/2" value="MBR130T1G">
 <attribute name="DIGI" value="MBR130T1GOSCT-ND"/>
 <variant name="Produccion" populate="no"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="GND83" library="supply1" deviceset="GND" device=""/>
 <part name="U1" library="7-Real_Time_Clock" deviceset="RV-3028-C7-32.768KHZ-1PPM-TA-QC" device="" package3d_urn="urn:adsk.eagle:package:47254546/2" value="RV-3028-C7">
 <attribute name="DIGI" value="2195-RV-3028-C732.768KHZ1PPM-TA-QCCT-ND"/>
 <variant name="Produccion" populate="no"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="GND100" library="supply1" library_urn="urn:adsk.eagle:library:371" deviceset="GND" device=""/>
 <part name="R10" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="R-US_" device="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="0">
 <attribute name="DIGI" value="RMCF0603ZT0R00CT-ND"/>
 <variant name="Produccion" populate="no"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="R12" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="R-US_" device="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="0">
 <attribute name="DIGI" value="RMCF0603ZT0R00CT-ND"/>
 <variant name="Produccion" populate="no"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="R13" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="R-US_" device="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="0">
 <attribute name="DIGI" value="RMCF0603ZT0R00CT-ND"/>
 <variant name="Produccion" populate="no"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="R14" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="R-US_" device="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="1K">
 <attribute name="DIGI" value="RMCF0603FT1K00CT-ND"/>
 <variant name="Produccion" populate="no"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="P+2" library="supply1" library_urn="urn:adsk.eagle:library:371" deviceset="VCC" device=""/>
 <part name="P+3" library="supply1" library_urn="urn:adsk.eagle:library:371" deviceset="VCC" device=""/>
 <part name="GND,1" library="8-testpad" library_urn="urn:adsk.eagle:library:50999982" deviceset="PTR1" device="-" package3d_urn="urn:adsk.eagle:package:50999988/1" value="PTR1-">
 <attribute name="DIGI" value="?"/>
 <variant name="Produccion" populate="no"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="+3V1" library="4-supply1" library_urn="urn:adsk.eagle:library:43159148" deviceset="+3V3" device=""/>
 <part name="1V8" library="5-testpad" library_urn="urn:adsk.eagle:library:40716132" deviceset="PTR1" device="TP10R" package3d_urn="urn:adsk.eagle:package:27959/1" value="PTR1TP10R">
 <variant name="Produccion" populate="no"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
-<part name="5V1" library="5-testpad" library_urn="urn:adsk.eagle:library:40716132" deviceset="PTR1" device="TP14R" package3d_urn="urn:adsk.eagle:package:27966/1" value="PTR1TP14R"/>
+<part name="5V1" library="5-testpad" library_urn="urn:adsk.eagle:library:40716132" deviceset="PTR1" device="TP14R" package3d_urn="urn:adsk.eagle:package:27966/1" value="PTR1TP14R">
+<variant name="Produccion_Sin_Modbus" populate="no"/>
+</part>
 <part name="R15" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="R-US_" device="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="100k">
 <attribute name="DIGI" value="RMCF0603FT10K0CT-ND"/>
 <variant name="Produccion" populate="no"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="R36" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="R-US_" device="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="100K">
 <attribute name="DIGI" value="RMCF0603FT100KCT-ND"/>
 <variant name="Produccion" populate="no"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="GND28" library="supply1" library_urn="urn:adsk.eagle:library:371" deviceset="GND" device=""/>
 <part name="+3V3" library="4-supply1" library_urn="urn:adsk.eagle:library:43159148" deviceset="+3V3" device=""/>
 <part name="SJ2" library="4-jumper" deviceset="SJ" device="'''" value="SJ-Estaño">
 <attribute name="DIGI" value="NC"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="R40" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="R-US_" device="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="10K">
 <attribute name="DIGI" value="RMCF0603FT10K0CT-ND"/>
 <variant name="Produccion" populate="no"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="R41" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="R-US_" device="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="10K">
 <spice>
@@ -57579,6 +57669,7 @@ Feel free to contact us at &lt;a href="mailto:Support@PCBLayout.com"&gt;Support@
 </spice>
 <attribute name="DIGI" value="RMCF0603FT10K0CT-ND"/>
 <variant name="Produccion" populate="no"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="R42" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="R-US_" device="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="10K">
 <spice>
@@ -57589,6 +57680,7 @@ Feel free to contact us at &lt;a href="mailto:Support@PCBLayout.com"&gt;Support@
 </spice>
 <attribute name="DIGI" value="RMCF0603FT10K0CT-ND"/>
 <variant name="Produccion" populate="no"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="P+4" library="supply1" library_urn="urn:adsk.eagle:library:371" deviceset="VCC" device=""/>
 <part name="GND30" library="supply1" library_urn="urn:adsk.eagle:library:371" deviceset="GND" device=""/>
@@ -57601,10 +57693,12 @@ Feel free to contact us at &lt;a href="mailto:Support@PCBLayout.com"&gt;Support@
 </spice>
 <attribute name="DIGI" value="RMCF0603FT10K0CT-ND"/>
 <variant name="Produccion" populate="no"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="R44" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="R-US_" device="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="0">
 <attribute name="DIGI" value="RMCF0603ZT0R00CT-ND"/>
 <variant name="Produccion" populate="no"/>
+<variant name="Produccion_Sin_Modbus" populate="no"/>
 </part>
 <part name="R46" library="3-rcl" library_urn="urn:adsk.eagle:library:37148363" deviceset="R-US_" device="R0603" package3d_urn="urn:adsk.eagle:package:37148722/7" value="0">
 <attribute name="DIGI" value="RMCF0603ZT0R00CT-ND"/>
