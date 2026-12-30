@@ -1,0 +1,62 @@
+(version 1)
+
+# Ningun taladro de via sobre un pad SMD, sea o no de la misma red (pedido de Jaime, 22-nov-2026).
+# physical_hole_clearance se revisa sin importar la red: el borde del taladro debe quedar a 0.05 mm o mas del pad.
+# Excepcion (guia de ruteo, regla 14): vias termicas en el pad expuesto (pad 21) de las fuentes U301 (3V3) y U410 (3V9); pad 11 y aperturas de pasta de U1001 (TPS61093, elevador de 12 V, 29-nov-2026); pad expuesto de U20 (pad 21) y rejilla termica GND del ESP32 U2 (pads 39 a 47), vias puestas por Jaime el 29-nov-2026.
+(rule "Taladro de via fuera de pads SMD"
+   (constraint physical_hole_clearance (min 0.05mm))
+   (condition "(A.Type == 'Via' && B.Type == 'Pad' && B.Pad_Type == 'SMD' && !(((B.memberOfFootprint('U301') || B.memberOfFootprint('U410')) && B.Pad_Number == '21') || (B.memberOfFootprint('U1001') && (B.Pad_Number == '11' || B.Pad_Number == '')) || (B.memberOfFootprint('U20') && B.Pad_Number == '21') || (B.memberOfFootprint('U2') && (B.Pad_Number == '39' || B.Pad_Number == '40' || B.Pad_Number == '41' || B.Pad_Number == '42' || B.Pad_Number == '43' || B.Pad_Number == '44' || B.Pad_Number == '45' || B.Pad_Number == '46' || B.Pad_Number == '47')))) || (B.Type == 'Via' && A.Type == 'Pad' && A.Pad_Type == 'SMD' && !(((A.memberOfFootprint('U301') || A.memberOfFootprint('U410')) && A.Pad_Number == '21') || (A.memberOfFootprint('U1001') && (A.Pad_Number == '11' || A.Pad_Number == '')) || (A.memberOfFootprint('U20') && A.Pad_Number == '21') || (A.memberOfFootprint('U2') && (A.Pad_Number == '39' || A.Pad_Number == '40' || A.Pad_Number == '41' || A.Pad_Number == '42' || A.Pad_Number == '43' || A.Pad_Number == '44' || A.Pad_Number == '45' || A.Pad_Number == '46' || A.Pad_Number == '47'))))"))
+
+# U8 (TS3A24157) y U16 (THVD1426), paso 0.5 mm: la huella del fabricante deja 0.200 mm entre pads vecinos (pedido de Jaime, 25-nov-2026).
+# Solo se relaja la holgura pad-pad dentro de la misma huella; pistas, vias y zonas junto a esos pads siguen en 0.2032.
+(rule "Pads de paso fino U8 y U16"
+   (constraint clearance (min 0.2mm))
+   (condition "A.Type == 'Pad' && B.Type == 'Pad' && ((A.memberOfFootprint('U8') && B.memberOfFootprint('U8')) || (A.memberOfFootprint('U16') && B.memberOfFootprint('U16')))"))
+
+# Puentes de estano SJ1, SJ3 y SJ5: los dos pads van a 0.198 mm a proposito, para cerrarlos con estano (pedido de Jaime, 25-nov-2026).
+# Solo entre los pads de cada puente; cualquier otra cosa junto a ellos sigue en 0.2032.
+(rule "Puentes de estano SJ1 SJ3 SJ5"
+   (constraint clearance (min 0.19mm))
+   (condition "A.Type == 'Pad' && B.Type == 'Pad' && ((A.memberOfFootprint('SJ1') && B.memberOfFootprint('SJ1')) || (A.memberOfFootprint('SJ3') && B.memberOfFootprint('SJ3')) || (A.memberOfFootprint('SJ5') && B.memberOfFootprint('SJ5')))"))
+
+# Conectores SMA J3/J4 (73251-5460, al borde): sus pads llegan al borde y quedan junto a los agujeros HOLE1-4 por diseno (pedido de Jaime, 25-nov-2026).
+# La mascara entre J3/J4 y HOLE1-4 se deja al fabricante, igual que la de U5/U8/U16 (la restriccion bridged_mask no la excluye en KiCad 10).
+(rule "SMA J3 J4 al borde"
+   (constraint edge_clearance (min 0mm))
+   (condition "A.memberOfFootprint('J3') || A.memberOfFootprint('J4') || B.memberOfFootprint('J3') || B.memberOfFootprint('J4')"))
+(rule "SMA J3 J4 junto a HOLE1-4"
+   (constraint hole_clearance (min 0mm))
+   (condition "((A.memberOfFootprint('J3') || A.memberOfFootprint('J4')) && B.memberOfFootprint('HOLE*')) || ((B.memberOfFootprint('J3') || B.memberOfFootprint('J4')) && A.memberOfFootprint('HOLE*'))"))
+
+# Ancho minimo de conexion (0.1524 mm) no aplica a vias en capas internas: anillos de vias vecinas de la misma red (pedido de Jaime, 26-nov-2026).
+# En Top y Bottom se sigue revisando.
+(rule "Conexion de vias en capas internas"
+   (constraint connection_width (min 0mm))
+   (layer inner)
+   (condition "A.Type == 'Via'"))
+
+# Serigrafia del encapsulado de Q2 y Q5: se omite la revision de serigrafia (sobre cobre y entre serigrafias) de esas huellas (pedido de Jaime, 26-nov-2026).
+(rule "Serigrafia de Q2 y Q5"
+   (constraint silk_clearance (min 0mm))
+   (severity ignore)
+   (condition "A.memberOfFootprint('Q2') || A.memberOfFootprint('Q5') || B.memberOfFootprint('Q2') || B.memberOfFootprint('Q5')"))
+
+# Serigrafia: se omite la revision de serigrafia sobre cobre y entre serigrafias en toda la placa (pedido de Jaime, 26-nov-2026).
+(rule "Omitir revision de serigrafia"
+   (constraint silk_clearance (min 0mm))
+   (severity ignore))
+
+# Textos de serigrafia: se omite la revision de alto y grosor de texto en tPlace y bPlace (pedido de Jaime, 26-nov-2026).
+(rule "Omitir textos de serigrafia"
+   (constraint text_height (min 0mm))
+   (constraint text_thickness (min 0mm))
+   (severity ignore)
+   (condition "A.Layer == 'F.SilkS' || A.Layer == 'B.SilkS'"))
+
+# Cruces de courtyard aprobados por Jaime (29-nov-2026): no hay colision fisica, los pads cumplen el margen.
+# Pares: R10/U1, C63/U10, R79/U10, R306/U301, R310/U301, C302/U301, R316/TP305, C304/TP305.
+# Si alguna de estas piezas se mueve, quitar su par de la condicion para que el DRC vuelva a revisarlo.
+(rule "Courtyards aprobados"
+   (severity ignore)
+   (constraint courtyard_clearance (min 0mm))
+   (condition "(A.Reference == 'R10' && B.Reference == 'U1') || (A.Reference == 'U1' && B.Reference == 'R10') || (A.Reference == 'C63' && B.Reference == 'U10') || (A.Reference == 'U10' && B.Reference == 'C63') || (A.Reference == 'R79' && B.Reference == 'U10') || (A.Reference == 'U10' && B.Reference == 'R79') || (A.Reference == 'R306' && B.Reference == 'U301') || (A.Reference == 'U301' && B.Reference == 'R306') || (A.Reference == 'R310' && B.Reference == 'U301') || (A.Reference == 'U301' && B.Reference == 'R310') || (A.Reference == 'C302' && B.Reference == 'U301') || (A.Reference == 'U301' && B.Reference == 'C302') || (A.Reference == 'R316' && B.Reference == 'TP305') || (A.Reference == 'TP305' && B.Reference == 'R316') || (A.Reference == 'C304' && B.Reference == 'TP305') || (A.Reference == 'TP305' && B.Reference == 'C304')"))
