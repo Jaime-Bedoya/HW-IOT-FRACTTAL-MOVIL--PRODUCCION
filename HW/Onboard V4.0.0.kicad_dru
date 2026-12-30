@@ -1,0 +1,78 @@
+(version 1)
+
+# Separacion de cobre 6 mil (0.1524 mm) para pistas y vias (aprobado por Jaime, 6-dic-2026, ruteo RS485/level shifter).
+# Va primero: las reglas especificas que siguen tienen prioridad. No aplica a zonas (mantienen su separacion propia).
+(rule "Separacion 6 mil pistas y vias"
+   (constraint clearance (min 0.1524mm))
+   (condition "(A.Type == 'Track' || A.Type == 'Via' || B.Type == 'Track' || B.Type == 'Via') && A.Type != 'Zone' && B.Type != 'Zone'"))
+
+# Ningun taladro de via sobre un pad SMD, sea o no de la misma red (pedido de Jaime, 22-nov-2026).
+# physical_hole_clearance se revisa sin importar la red: el borde del taladro debe quedar a 0.05 mm o mas del pad.
+# Excepcion (guia de ruteo, regla 14): vias termicas en el pad expuesto de las fuentes: pad 21 de U301 (3V3) y U410 (3V9), pad 9 de U903 (LDO NCV8187) y pad 11 de U802/U803 (TPS22954) (V5.0, 26-nov-2026); pad 11 y aperturas de pasta de U1001 (TPS61093, 28-nov-2026); pad 21 de U20 (TXB0108, pad termico, 29-nov-2026).
+(rule "Taladro de via fuera de pads SMD"
+   (constraint physical_hole_clearance (min 0.05mm))
+   (condition "(A.Type == 'Via' && B.Type == 'Pad' && B.Pad_Type == 'SMD' && !(((B.memberOfFootprint('U301') || B.memberOfFootprint('U410') || B.memberOfFootprint('U20')) && B.Pad_Number == '21') || (B.memberOfFootprint('U903') && B.Pad_Number == '9') || ((B.memberOfFootprint('U802') || B.memberOfFootprint('U803')) && B.Pad_Number == '11') || (B.memberOfFootprint('U1001') && (B.Pad_Number == '11' || B.Pad_Number == '')))) || (B.Type == 'Via' && A.Type == 'Pad' && A.Pad_Type == 'SMD' && !(((A.memberOfFootprint('U301') || A.memberOfFootprint('U410') || A.memberOfFootprint('U20')) && A.Pad_Number == '21') || (A.memberOfFootprint('U903') && A.Pad_Number == '9') || ((A.memberOfFootprint('U802') || A.memberOfFootprint('U803')) && A.Pad_Number == '11') || (A.memberOfFootprint('U1001') && (A.Pad_Number == '11' || A.Pad_Number == ''))))"))
+
+# U8 (TS3A24157) y U16 (THVD1426), paso 0.5 mm: la huella del fabricante deja 0.200 mm entre pads vecinos (pedido de Jaime, 25-nov-2026).
+# Solo se relaja la holgura pad-pad dentro de la misma huella; pistas, vias y zonas junto a esos pads siguen en 0.2032.
+(rule "Pads de paso fino U8 y U16"
+   (constraint clearance (min 0.2mm))
+   (condition "A.Type == 'Pad' && B.Type == 'Pad' && ((A.memberOfFootprint('U8') && B.memberOfFootprint('U8')) || (A.memberOfFootprint('U16') && B.memberOfFootprint('U16')))"))
+
+# U3 (FXLS8974CF, DFN-10 2x2 paso 0.4 mm): la huella del fabricante deja 0.15 mm entre pads vecinos (acelerometro agregado 6-dic-2026).
+# Solo entre pads de U3; pistas, vias y zonas junto a esos pads siguen en 0.2.
+(rule "Pads de paso fino U3"
+   (constraint clearance (min 0.15mm))
+   (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U3') && B.memberOfFootprint('U3')"))
+
+# Puentes de estano SJ1, SJ3 y SJ5: los dos pads van a 0.198 mm a proposito, para cerrarlos con estano (pedido de Jaime, 25-nov-2026).
+# Solo entre los pads de cada puente; cualquier otra cosa junto a ellos sigue en 0.2032.
+(rule "Puentes de estano SJ1 SJ3 SJ5"
+   (constraint clearance (min 0.19mm))
+   (condition "A.Type == 'Pad' && B.Type == 'Pad' && ((A.memberOfFootprint('SJ1') && B.memberOfFootprint('SJ1')) || (A.memberOfFootprint('SJ3') && B.memberOfFootprint('SJ3')) || (A.memberOfFootprint('SJ5') && B.memberOfFootprint('SJ5')))"))
+
+# Conectores SMA J3/J4 (73251-5460, al borde): sus pads llegan al borde y quedan junto a los agujeros HOLE1-4 por diseno (pedido de Jaime, 25-nov-2026).
+# La mascara entre J3/J4 y HOLE1-4 se deja al fabricante, igual que la de U5/U8/U16 (la restriccion bridged_mask no la excluye en KiCad 10).
+# APROBADO por Jaime (29-nov-2026): HOLE1-4 (NPTH 0.4 mm) quedan a 0.006-0.021 mm de las masas G1-G4 de J3/J4 en Top y Bottom; se exceptuan
+# de la regla de ningun taladro a menos de 0.05 mm de un pad SMD (guia de ruteo, regla 19).
+(rule "SMA J3 J4 al borde"
+   (constraint edge_clearance (min 0mm))
+   (condition "A.memberOfFootprint('J3') || A.memberOfFootprint('J4') || B.memberOfFootprint('J3') || B.memberOfFootprint('J4')"))
+(rule "SMA J3 J4 junto a HOLE1-4"
+   (constraint hole_clearance (min 0mm))
+   (condition "((A.memberOfFootprint('J3') || A.memberOfFootprint('J4')) && B.memberOfFootprint('HOLE*')) || ((B.memberOfFootprint('J3') || B.memberOfFootprint('J4')) && A.memberOfFootprint('HOLE*'))"))
+
+# Ancho minimo de conexion 0.1524 mm (en V4.1 esta en la configuracion de la placa; aqui como regla para no tocar el .kicad_pro) (pedido de Jaime, 26-nov-2026).
+(rule "Ancho minimo de conexion"
+   (constraint connection_width (min 0.1524mm)))
+
+# Ancho minimo de conexion (0.1524 mm) no aplica a vias en capas internas: anillos de vias vecinas de la misma red (pedido de Jaime, 26-nov-2026).
+# En Top y Bottom se sigue revisando.
+(rule "Conexion de vias en capas internas"
+   (constraint connection_width (min 0mm))
+   (layer inner)
+   (condition "A.Type == 'Via'"))
+
+# Serigrafia del encapsulado de Q2 y Q5: se omite la revision de serigrafia (sobre cobre y entre serigrafias) de esas huellas (pedido de Jaime, 26-nov-2026).
+(rule "Serigrafia de Q2 y Q5"
+   (constraint silk_clearance (min 0mm))
+   (severity ignore)
+   (condition "A.memberOfFootprint('Q2') || A.memberOfFootprint('Q5') || B.memberOfFootprint('Q2') || B.memberOfFootprint('Q5')"))
+
+# Serigrafia: se omite la revision de serigrafia sobre cobre y entre serigrafias en toda la placa (pedido de Jaime, 26-nov-2026).
+(rule "Omitir revision de serigrafia"
+   (constraint silk_clearance (min 0mm))
+   (severity ignore))
+
+# Textos de serigrafia: se omite la revision de alto y grosor de texto en tPlace y bPlace (pedido de Jaime, 26-nov-2026).
+(rule "Omitir textos de serigrafia"
+   (constraint text_height (min 0mm))
+   (constraint text_thickness (min 0mm))
+   (severity ignore)
+   (condition "A.Layer == 'F.SilkS' || A.Layer == 'B.SilkS'"))
+
+# Alivio termico con un solo radio, aprobado por Jaime (29-nov-2026): pads de GND de componentes pequenos que no manejan potencia
+# (C806.1, C13.2, R812.1, R463.1, U8.5, Q2.2). Para el resto de la placa sigue el minimo de 2 radios de la zona.
+(rule "Alivio termico GND con un radio (aprobado)"
+   (constraint min_resolved_spokes 1)
+   (condition "A.Type == 'Pad' && ((A.memberOfFootprint('C806') && A.Pad_Number == '1') || (A.memberOfFootprint('C13') && A.Pad_Number == '2') || (A.memberOfFootprint('R812') && A.Pad_Number == '1') || (A.memberOfFootprint('R463') && A.Pad_Number == '1') || (A.memberOfFootprint('U8') && A.Pad_Number == '5') || (A.memberOfFootprint('Q2') && A.Pad_Number == '2'))"))
